@@ -12,12 +12,7 @@ class ImageComponent < ViewComponent::Base
 
   def call
     if image
-      puts image.url
-      puts ":lsaldkalsdkl", size, options
-      merged_options = default_options.merge(options)
-      merged_options[:width] ||= 100 if merged_options[:height].blank?
-      merged_options[:height] ||= 100 if merged_options[:width].blank?
-      image_tag image.url(size), merged_options
+      image_tag image.url(size), default_options.merge(options)
     else
       content_tag :div, nil, class: ['image-placeholder', size].join(' ')
     end
