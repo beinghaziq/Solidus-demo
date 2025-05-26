@@ -65,7 +65,7 @@ group :test do
 end
 gem "responders"
 gem "solidus_support", ">= 0.12.0"
-gem "view_component", "~> 3.0"
+gem "view_component", "~> 3.23"
 gem "tailwindcss-rails", "~> 3.0"
 
 group :test do
